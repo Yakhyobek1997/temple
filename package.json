@@ -53,5 +53,8 @@
   "devDependencies": {
     "dotenv": "^8.2.0",
     "prettier": "^2.3.1"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   }
 }
